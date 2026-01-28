@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "kanbanflex": {
+      "command": "python3",
+      "args": [
+        "/home/frederico-ferreira/Projetos/kanban-flex-mcp-server/main.py"
+      ],
+      "env": {
+        "KANBANFLEX_TOKEN": "<seu-token-aqui>"
+      }
+    }
+  }
+}
